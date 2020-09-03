@@ -15,4 +15,4 @@ Version 1 uses SDL2, along with some SDL plugins to do some text handling.
 Version 2 is planned to be able to handle SDL2, OpenGL, and Vulkan so that the user can do whatever with it.
 
 ## Libraries Used
-In v1.x I used a bunch of random libraries as I really didn't know what I was doing, they ranged from SDL2 to boost to sol2, I think there was a point where the dependencies' folder was in measured in gigabytes. Luckily the binaries weren't that big. I would list the libraries but they are so messy and I didn't document myself well back then.
+In v1.x it was built on Visual Studio 17 and 19. I used a bunch of random libraries as I really didn't know what I was doing, they ranged from SDL2 to boost to sol2, I think there was a point where the dependencies' folder was in measured in gigabytes. Luckily the binaries weren't that big. I would list the libraries but they are so messy and I didn't document myself well back then.
